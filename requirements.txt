@@ -1,0 +1,9 @@
+flask
+transformers
+torch
+datasets
+scikit-learn
+numpy
+pandas
+sentencepiece
+protobuf
